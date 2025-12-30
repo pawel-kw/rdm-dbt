@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: orders_enriched
+    description: "Orders enriched with reference data coming from seeds."
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: country_code
+        tests:
+          - not_null
+      - name: product_sku
+        tests:
+          - not_null

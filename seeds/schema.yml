@@ -1,0 +1,38 @@
+version: 2
+
+seeds:
+  - name: country_codes
+    description: "Reference data: ISO-ish country codes and regions."
+    columns:
+      - name: country_code
+        tests:
+          - unique
+          - not_null
+      - name: country_name
+        tests:
+          - not_null
+
+  - name: product_categories
+    description: "Reference data: SKU to product/category mapping."
+    columns:
+      - name: product_sku
+        tests:
+          - unique
+          - not_null
+      - name: category
+        tests:
+          - not_null
+
+  - name: orders
+    description: "Example transactional-ish data (also a seed, for a self-contained demo)."
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+      - name: order_date
+        tests:
+          - not_null

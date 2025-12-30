@@ -1,0 +1,19 @@
+name: rdm_reference_data_demo
+version: "1.0.0"
+config-version: 2
+
+profile: rdm_reference_data_demo
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+flags:
+  require_generic_test_arguments_property: true

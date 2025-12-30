@@ -1,0 +1,36 @@
+# dbt build artifacts
+/target/
+/dbt_internal_packages/
+
+# dbt logs
+/logs/
+
+# dbt user-specific
+/.user.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Misc
+*.log
+*.tmp

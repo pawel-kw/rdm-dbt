@@ -1,0 +1,5 @@
+order_id,customer_id,country_code,product_sku,order_date,amount_usd
+1001,C001,US,SKU-001,2025-01-03,49.00
+1002,C002,CA,SKU-002,2025-01-04,129.00
+1003,C003,PL,SKU-101,2025-01-05,19.00
+1004,C001,GB,SKU-002,2025-01-08,129.00
